@@ -1,15 +1,12 @@
 # Brand assets
 
-Drop real Yorkshire Essence assets here, then wire them up:
+- **`hero-product.webp`** — the hero product photography (bottle, marble
+  pedestal, blossom, silk, window light), extracted from the reference and
+  feathered at its edges so it blends over the CSS-built brown environment in
+  `src/components/Hero.jsx`. Replace this file to swap the product shot.
+- **`logo.png`** — the official Yorkshire Essence monogram crest (background
+  removed to transparent). Rendered via `src/components/Emblem.jsx` in the
+  header; `public/favicon.png` is generated from it.
 
-- **Perfume bottle photography** → import the image in
-  `src/components/Hero.jsx` and render it in place of `<PerfumeBottle />`.
-  A PNG/WebP with a transparent or ivory background works best with the
-  existing warm halo and shadow treatment.
-- **Brand logo** → replace the typographic lockup in
-  `src/components/Wordmark.jsx` with an `<img>`, keeping its `aria-label`.
-
-Until real assets are supplied, the page uses a tasteful vector bottle
-(`PerfumeBottle.jsx`) and a typographic wordmark so there are no broken images.
-
-Social links live in one place: `src/brand.js`.
+The dark-brown interior, window-light wash and all typography are built in
+HTML/CSS (not baked into any image), so text stays crisp and responsive.

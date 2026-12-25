@@ -1,10 +1,6 @@
 import { MotionConfig } from 'framer-motion'
 import Header from './components/Header'
 import Hero from './components/Hero'
-import DevelopmentStatus from './components/DevelopmentStatus'
-import BrandStatement from './components/BrandStatement'
-import SocialLinks from './components/SocialLinks'
-import Footer from './components/Footer'
 
 /**
  * Yorkshire Essence — Coming Soon experience.
@@ -26,12 +22,7 @@ export default function App() {
 
       <main>
         <Hero />
-        <DevelopmentStatus />
-        <BrandStatement />
-        <SocialLinks />
       </main>
-
-      <Footer />
     </MotionConfig>
   )
 }

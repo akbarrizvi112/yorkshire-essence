@@ -16,16 +16,16 @@
 
   body {
     margin: 0;
-    background-color: #f8f5ef; /* warm ivory */
-    color: #30231e; /* espresso */
+    background-color: #1e1106; /* dark chocolate — matches hero backdrop */
+    color: #f4ebdd; /* ivory */
     font-family: '"DM Sans"', system-ui, sans-serif;
     overflow-x: hidden;
   }
 
   /* Refined text selection in brand tones */
   ::selection {
-    background-color: #b69a70;
-    color: #f8f5ef;
+    background-color: #c7a45f;
+    color: #1e1106;
   }
 }
 

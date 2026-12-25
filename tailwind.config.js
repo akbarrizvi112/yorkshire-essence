@@ -4,13 +4,16 @@ export default {
   theme: {
     extend: {
       colors: {
-        // Yorkshire Essence — centralized brand palette
-        ivory: '#F8F5EF', // Warm Ivory
-        champagne: '#E5D6C2', // Champagne Beige
-        cream: '#F1EAE0', // Soft Cream
-        gold: '#B69A70', // Muted Gold
-        espresso: '#30231E', // Espresso Brown
-        'deep-brown': '#211915', // Deep Brown
+        // Yorkshire Essence — palette extracted from the reference hero
+        'dark-brown': '#352317',
+        'deep-brown': '#4A3020',
+        'warm-brown': '#6A4930',
+        champagne: '#D8C19A',
+        gold: '#C7A45F',
+        ivory: '#F4EBDD',
+        cream: '#E8D8BF',
+        marble: '#C9B69B',
+        espresso: '#30231E',
       },
       fontFamily: {
         // Elegant display serif for headlines
