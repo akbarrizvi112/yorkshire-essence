@@ -1,0 +1,61 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    color-scheme: light;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+  }
+
+  body {
+    margin: 0;
+    background-color: #f8f5ef; /* warm ivory */
+    color: #30231e; /* espresso */
+    font-family: '"DM Sans"', system-ui, sans-serif;
+    overflow-x: hidden;
+  }
+
+  /* Refined text selection in brand tones */
+  ::selection {
+    background-color: #b69a70;
+    color: #f8f5ef;
+  }
+}
+
+@layer utilities {
+  /* Subtle fine-grain paper texture for a tactile, editorial feel */
+  .bg-grain {
+    background-image: radial-gradient(
+      rgba(48, 35, 30, 0.04) 1px,
+      transparent 1px
+    );
+    background-size: 3px 3px;
+  }
+
+  .text-balance {
+    text-wrap: balance;
+  }
+}
+
+/* Honour reduced-motion preferences globally as a safety net
+   (Framer Motion handles component-level motion separately). */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
+}
